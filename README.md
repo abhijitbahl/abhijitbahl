@@ -1,16 +1,21 @@
-## Hi there 👋
+### Abhijit Bahl
 
-<!--
-**abhijitbahl/abhijitbahl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer, 9 years. Java, Spring Boot, Kafka, distributed systems.
+Comfortable across the stack when a feature needs taking end to end.
+Currently at CVS Health, previously JP Morgan, Nordstrom, Disney, Vanguard.
 
-Here are some ideas to get you started:
+**Now:** [distributed-lovable](https://github.com/abhijitbahl/distributed-lovable) —
+an AI app-builder as seven Spring Boot services on GKE Autopilot. Kafka and Feign
+between services, a choreographed saga for cross-service file operations, Redis-backed
+routing to per-user Kubernetes preview pods, per-service GitHub Actions with Jib.
+The [React + Vite frontend](https://github.com/abhijitbahl/Front_End_Project_Companion)
+and the Node.js preview proxy are mine too — I built and operate the whole thing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Interested in:** event-driven systems, storage and messaging infrastructure,
+and the operational side of distributed systems.
+
+**Backend** Java · Spring Boot · Kafka · RabbitMQ · PostgreSQL · Redis · DynamoDB
+**Infra** Kubernetes · GKE · AWS · Terraform · GitHub Actions
+**Frontend** React · TypeScript · Angular · Node.js
+
+[LinkedIn](https://linkedin.com/in/abhijit-bahl)
